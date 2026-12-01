@@ -1,34 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T09:28:17.009597+00:00",
+  "fetchedAt": "2026-12-01T03:35:02.623243+00:00",
   "days": {
-    "2026-11-09": [
-      "Voting Day"
-    ],
-    "2026-11-10": [
-      "Voting Day"
-    ],
-    "2026-11-11": [
-      "Voting Day",
-      "Veterans Day"
-    ],
-    "2026-11-12": [
-      "Voting Day"
-    ],
-    "2026-11-17": [
-      "Voting Day"
-    ],
-    "2026-11-18": [
-      "Voting Day"
-    ],
-    "2026-11-19": [
-      "Voting Day"
-    ],
-    "2026-11-20": [
-      "Votes Canceled on 11/18/2026; Previously: Voting Day"
-    ],
-    "2026-11-26": [
-      "Thanksgiving"
-    ],
     "2026-11-30": [
       "Voting Day"
     ],
@@ -199,6 +171,42 @@
       "Voting Day"
     ],
     "2027-04-09": [
+      "Voting Day"
+    ],
+    "2027-04-12": [
+      "Voting Day"
+    ],
+    "2027-04-13": [
+      "Voting Day"
+    ],
+    "2027-04-14": [
+      "Voting Day"
+    ],
+    "2027-04-15": [
+      "Voting Day"
+    ],
+    "2027-04-26": [
+      "Voting Day"
+    ],
+    "2027-04-27": [
+      "Voting Day"
+    ],
+    "2027-04-28": [
+      "Voting Day"
+    ],
+    "2027-04-29": [
+      "Voting Day"
+    ],
+    "2027-05-03": [
+      "Voting Day"
+    ],
+    "2027-05-04": [
+      "Voting Day"
+    ],
+    "2027-05-05": [
+      "Voting Day"
+    ],
+    "2027-05-06": [
       "Voting Day"
     ]
   }
