@@ -238,10 +238,7 @@
   "119460": "Committee on Education and Workforce",
   "119504": "Committee on House Administration",
   "118857": "Committee on Rules",
-  "119306": "Western Hemisphere Subcommittee (Committee on Foreign Affairs)",
   "119501": "Committee on Education and Workforce",
-  "119559": "Committee on Agriculture",
-  "119529": "Subcommittee on Water, Wildlife and Fisheries (Committee on Natural Resources)",
   "119537": "Committee on Homeland Security",
   "119590": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
   "119592": "Africa Subcommittee (Committee on Foreign Affairs)",
@@ -336,5 +333,8 @@
   "119589": "Committee on Homeland Security",
   "119597": "Subcommittee on Contracting and Infrastructure (Committee on Small Business)",
   "119594": "Subcommittee on Federal Law Enforcement (Committee on Oversight and Government Reform)",
-  "119596": "Subcommittee on Health (Committee on Veterans' Affairs)"
+  "119596": "Subcommittee on Health (Committee on Veterans' Affairs)",
+  "119306": "Western Hemisphere Subcommittee (Committee on Foreign Affairs)",
+  "119559": "Committee on Agriculture",
+  "119529": "Subcommittee on Water, Wildlife and Fisheries (Committee on Natural Resources)"
 }

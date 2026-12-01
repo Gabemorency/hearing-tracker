@@ -4630,5 +4630,154 @@
       }
     ],
     "inSession": true
+  },
+  "2026-12-01": {
+    "hearings": [
+      {
+        "chamber": "House",
+        "committee": "Committee on Financial Services",
+        "chair": "About Us",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2128 RHOB",
+        "topic": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+        "details": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+        "witnesses": [
+          "The Honorable Travis Hill, Chairman, Federal Deposit Insurance Corporation",
+          "The Honorable Michelle Bowman, Vice Chair for Supervision, Board of Governors of the Federal Reserve System",
+          "The Honorable Jonathan Gould, Comptroller, Office of the Comptroller of the Currency",
+          "The Honorable John Crews, Chairman, National Credit Union Administration",
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411254"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)",
+        "chair": "Sen. Chuck Grassley (R-IA), Chair · Sen. Dick Durbin (D-IL), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2141 RHOB",
+        "topic": "Surveillance Without Safeguards: Government Monitoring and the Constitution",
+        "details": "Surveillance Without Safeguards: Government Monitoring and the Constitution",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://judiciary.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
+        "chair": "James Comer",
+        "time": "1:00 PM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2154 RHOB",
+        "topic": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents\" (Cancelled)",
+        "details": "Oversight of the Bureau of Alcohol, Tobacco, Firearms and Explosives’ Out-of-Business Records Retention Practices",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": true,
+        "changes": [],
+        "link": "https://oversight.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
+        "chair": "James Comer",
+        "time": "1:00 PM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2154 RHOB",
+        "topic": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents",
+        "details": "Oversight of the Bureau of Alcohol, Tobacco, Firearms and Explosives’ Out-of-Business Records Retention Practices",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://oversight.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)",
+        "chair": "Sen. Rand Paul (R-KY), Chair · Sen. Gary Peters (D-MI), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Cannon (CHOB)",
+        "room": "310 CHOB",
+        "topic": "Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence",
+        "details": "Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://homeland.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Europe Subcommittee (Committee on Foreign Affairs)",
+        "chair": "Rep. Brian Mast (R-FL), Chair · Rep. Gregory Meeks (D-NY), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2200 RHOB",
+        "topic": "The War in Ukraine: Lessons Learned and Future Threats",
+        "details": "The War in Ukraine: Lessons Learned and Future Threats",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://foreignaffairs.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
+        "chair": "Sen. Tom Cotton (R-AR), Chair · Sen. Mark Warner (D-VA), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2141 RHOB",
+        "topic": "A Climate of Bias: How Environmental Activists Influence the Judiciary” (Rescheduled)",
+        "witnesses": [],
+        "details": "",
+        "cancelled": true,
+        "changes": [],
+        "link": "https://judiciary.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
+        "chair": "Sen. Joni Ernst (R-IA), Chair · Sen. Ed Markey (D-MA), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2360 RHOB",
+        "topic": "Beyond the Content: Small Businesses in America's Creator Economy.",
+        "witnesses": [],
+        "details": "",
+        "cancelled": false,
+        "changes": [],
+        "link": ""
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Financial Services",
+        "chair": "About Us",
+        "time": "2:00 PM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2220 RHOB",
+        "topic": "The Semi-Annual Report of the Bureau of Consumer Financial Protection",
+        "witnesses": [
+          "The Honorable Russell Vought, Acting Director, Consumer Financial Protection Bureau"
+        ],
+        "details": "",
+        "cancelled": false,
+        "changes": [],
+        "link": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411175"
+      }
+    ],
+    "inSession": false
   }
 }
