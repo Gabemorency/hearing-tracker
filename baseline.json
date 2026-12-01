@@ -1,16 +1,91 @@
 {
-  "date": "2026-11-30",
-  "generated": "3:40 AM ET · Saturday, November 28, 2026",
+  "date": "2026-12-02",
+  "generated": "3:10 AM ET · Tuesday, December 1, 2026",
   "hearings": [
     {
       "chamber": "House",
-      "committee": "Committee on Rules",
+      "committee": "Committee on Financial Services",
       "chair": "",
-      "time": "4:00 PM ET",
-      "building": "Capitol",
-      "room": "H-313 CAPITOL",
-      "topic": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5",
-      "details": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5",
+      "time": "10:00 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2128 RHOB",
+      "topic": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+      "details": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)",
+      "chair": "",
+      "time": "10:00 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2141 RHOB",
+      "topic": "Surveillance Without Safeguards: Government Monitoring and the Constitution",
+      "details": "Surveillance Without Safeguards: Government Monitoring and the Constitution",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
+      "chair": "James Comer",
+      "time": "1:00 PM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2154 RHOB",
+      "topic": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents\" (Cancelled)",
+      "details": "Oversight of the Bureau of Alcohol, Tobacco, Firearms and Explosives’ Out-of-Business Records Retention Practices",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": true,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
+      "chair": "James Comer",
+      "time": "1:00 PM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2154 RHOB",
+      "topic": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents",
+      "details": "Oversight of the Bureau of Alcohol, Tobacco, Firearms and Explosives’ Out-of-Business Records Retention Practices",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)",
+      "chair": "",
+      "time": "2:00 PM ET",
+      "building": "Cannon (CHOB)",
+      "room": "310 CHOB",
+      "topic": "Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence",
+      "details": "Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Europe Subcommittee (Committee on Foreign Affairs)",
+      "chair": "",
+      "time": "2:00 PM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2200 RHOB",
+      "topic": "The War in Ukraine: Lessons Learned and Future Threats",
+      "details": "The War in Ukraine: Lessons Learned and Future Threats",
       "witnesses": [
         "Witnesses not yet publicly posted"
       ],

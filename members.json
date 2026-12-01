@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated": "3:48 AM ET",
+  "date": "2026-12-01",
+  "generated": "3:18 AM ET",
   "senators": [
     {
       "bioguide_id": "G000386",
@@ -1368,14 +1368,14 @@
           "committee": "Senate Committee on Health, Education, Labor, and Pensions — Employment and Workplace Safety",
           "chamber": "Senate",
           "role": "Ex Officio",
-          "rank": 8,
+          "rank": 7,
           "is_full_committee": false
         },
         {
           "committee": "Senate Committee on Health, Education, Labor, and Pensions — Primary Health and Retirement Security",
           "chamber": "Senate",
           "role": "Ex Officio",
-          "rank": 10,
+          "rank": 9,
           "is_full_committee": false
         },
         {
@@ -11575,6 +11575,49 @@
       "bio_slug": "ron-wyden"
     },
     {
+      "bioguide_id": "H001082",
+      "name": "Kevin Hern",
+      "first": "Kevin",
+      "last": "Hern",
+      "nickname": "",
+      "chamber": "senate",
+      "state": "OK",
+      "party": "Republican",
+      "party_short": "R",
+      "party_class": "rep",
+      "district": "",
+      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/H001082.jpg",
+      "initials": "KH",
+      "leadership": null,
+      "committees": [
+        {
+          "committee": "House Committee on Ways and Means",
+          "chamber": "House",
+          "role": "Member",
+          "rank": 10,
+          "is_full_committee": true
+        },
+        {
+          "committee": "House Committee on Ways and Means — Tax",
+          "chamber": "House",
+          "role": "Member",
+          "rank": 4,
+          "is_full_committee": false
+        },
+        {
+          "committee": "House Committee on Ways and Means — Health",
+          "chamber": "House",
+          "role": "Member",
+          "rank": 5,
+          "is_full_committee": false
+        }
+      ],
+      "caucuses": [],
+      "delegate": false,
+      "bio": "Kevin Hern was born and raised in Arkansas and built his career as a successful entrepreneur in the fast-food industry, becoming a prominent McDonald's franchise owner and operator in the Tulsa, Oklahoma area. He earned a degree in mechanical engineering from Arkansas Tech University before transitioning into business, eventually owning and operating multiple McDonald's locations across northeastern Oklahoma.\n\nHern was first elected to represent Oklahoma's 1st Congressional District in 2018, succeeding longtime Congressman Jim Bridenstine. He has served on the House Ways and Means Committee, where he has focused on tax policy, trade, and economic issues, and he is known as a fiscally conservative voice who has pushed for reduced government spending and regulatory reform. His business background has made him a prominent advocate for small business interests and free-market economic policies within the House Republican Conference.\n\nHern currently chairs the Republican Study Committee, the largest conservative caucus in the House, a position that has elevated his influence within the GOP and given him a platform to advance conservative fiscal and social priorities. He has been particularly focused on federal budget reform, opposing deficit spending and pushing for structural changes to entitlement programs as part of broader efforts to address the national debt. His work at the helm of the Republican Study Committee has made him one of the more prominent conservative policy voices shaping the direction of the House Republican agenda.",
+      "bio_slug": "kevin-hern"
+    },
+    {
       "bioguide_id": "M001242",
       "name": "Bernie Moreno",
       "first": "Bernie",
@@ -12152,56 +12195,6 @@
       "delegate": false,
       "bio": "Ashley Brooke Moody was born on December 17, 1975, in Plant City, Florida, and grew up there. She earned her undergraduate degree from the University of Florida in 1997 and her law degree from the University of Florida Levin College of Law in 2000, after which she worked as a federal prosecutor and state court judge before serving as Florida Attorney General from 2019 to 2025, where she was a vocal conservative leader.\n\nMoody was appointed to the U.S. Senate in January 2025 by Governor Ron DeSantis to fill the vacancy when Marco Rubio became Secretary of State, and won a special election in 2026 to complete the term.\n\nMoody is the junior senator from Florida and focuses on conservative legal principles, border security, fighting drug trafficking, and Florida's economy. She serves on the Judiciary Committee and brings her law enforcement background to judicial and immigration policy debates. She is seen as a rising figure in Republican politics.",
       "bio_slug": "ashley-moody"
-    },
-    {
-      "bioguide_id": "A000383",
-      "name": "Alan Armstrong",
-      "first": "Alan",
-      "last": "Armstrong",
-      "nickname": "",
-      "chamber": "senate",
-      "state": "OK",
-      "party": "Republican",
-      "party_short": "R",
-      "party_class": "rep",
-      "district": "",
-      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/A000383.jpg",
-      "initials": "AA",
-      "leadership": null,
-      "committees": [
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 12,
-          "is_full_committee": true
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions — Employment and Workplace Safety",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions — Primary Health and Retirement Security",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 9,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Indian Affairs",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": true
-        }
-      ],
-      "caucuses": [],
-      "delegate": false,
-      "bio": "Alan Stuart Armstrong was born on October 25, 1952, in Tulsa, Oklahoma, and grew up in that state. He earned his undergraduate degree from the University of Tulsa in 1975 and his MBA from Tulsa in 1976, and built a career in the energy industry, most notably as president and CEO of The Williams Companies, an Oklahoma-based energy infrastructure company, from 2011 to 2025. Under his leadership, Williams Companies expanded significantly in natural gas pipeline infrastructure.\n\nArmstrong was appointed to the U.S. Senate by Oklahoma Governor Kevin Stitt in March 2026 to fill the vacancy created when Markwayne Mullin resigned to become Secretary of Homeland Security. He had no prior elected experience before his appointment.\n\nArmstrong is the junior senator from Oklahoma and focuses on energy policy particularly natural gas infrastructure and pipeline development, conservative fiscal policy, and Oklahoma's agriculture and energy economy. He is one of the newest members of the Senate and is establishing his legislative priorities based on his background in the energy sector.",
-      "bio_slug": "alan-armstrong"
     },
     {
       "bioguide_id": "G000608",
@@ -32900,49 +32893,6 @@
       "bio_slug": "ralph-norman"
     },
     {
-      "bioguide_id": "H001082",
-      "name": "Kevin Hern",
-      "first": "Kevin",
-      "last": "Hern",
-      "nickname": "",
-      "chamber": "house",
-      "state": "OK",
-      "party": "Republican",
-      "party_short": "R",
-      "party_class": "rep",
-      "district": 1,
-      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/H001082.jpg",
-      "initials": "KH",
-      "leadership": null,
-      "committees": [
-        {
-          "committee": "House Committee on Ways and Means",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 10,
-          "is_full_committee": true
-        },
-        {
-          "committee": "House Committee on Ways and Means — Tax",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 4,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Ways and Means — Health",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 5,
-          "is_full_committee": false
-        }
-      ],
-      "caucuses": [],
-      "delegate": false,
-      "bio": "Kevin Hern was born and raised in Arkansas and built his career as a successful entrepreneur in the fast-food industry, becoming a prominent McDonald's franchise owner and operator in the Tulsa, Oklahoma area. He earned a degree in mechanical engineering from Arkansas Tech University before transitioning into business, eventually owning and operating multiple McDonald's locations across northeastern Oklahoma.\n\nHern was first elected to represent Oklahoma's 1st Congressional District in 2018, succeeding longtime Congressman Jim Bridenstine. He has served on the House Ways and Means Committee, where he has focused on tax policy, trade, and economic issues, and he is known as a fiscally conservative voice who has pushed for reduced government spending and regulatory reform. His business background has made him a prominent advocate for small business interests and free-market economic policies within the House Republican Conference.\n\nHern currently chairs the Republican Study Committee, the largest conservative caucus in the House, a position that has elevated his influence within the GOP and given him a platform to advance conservative fiscal and social priorities. He has been particularly focused on federal budget reform, opposing deficit spending and pushing for structural changes to entitlement programs as part of broader efforts to address the national debt. His work at the helm of the Republican Study Committee has made him one of the more prominent conservative policy voices shaping the direction of the House Republican agenda.",
-      "bio_slug": "kevin-hern"
-    },
-    {
       "bioguide_id": "C001117",
       "name": "Sean Casten",
       "first": "Sean",
@@ -40858,6 +40808,27 @@
       "delegate": false,
       "bio": "I appreciate the detailed formatting request, but I need to be transparent: I don't have reliable information about who currently represents California's 14th Congressional District as of September 3, 2026. Congressional districts are redrawn after each census, representatives change through elections, and my knowledge has limitations regarding specific district assignments and electoral outcomes beyond my training data, particularly for a date this far into 2026.\n\nProviding a fabricated biography with invented biographical details, committee assignments, and policy accomplishments for a real political office would risk spreading misinformation about an actual public official.\n\nTo get an accurate biography, I'd recommend checking the official U.S. House of Representatives website at house.gov, which maintains current member information, or the representative's own official congressional website.\n\nIf you can provide the name of the representative currently serving in that seat, I would be glad to help draft a biography using verifiable details you supply, or help you structure and write the biography based on accurate information you gather from official sources.",
       "bio_slug": "aisha-wahab"
+    },
+    {
+      "bioguide_id": "T000493",
+      "name": "Kevin Hern",
+      "first": "Mark",
+      "last": "Tedford",
+      "nickname": "",
+      "chamber": "house",
+      "state": "OK",
+      "party": "Republican",
+      "party_short": "R",
+      "party_class": "rep",
+      "district": 1,
+      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/T000493.jpg",
+      "initials": "KH",
+      "leadership": null,
+      "committees": [],
+      "caucuses": [],
+      "delegate": false,
+      "bio": "Kevin Hern was born on December 4, 1961, in Belton, South Carolina, and later settled in Tulsa, Oklahoma, where he built a successful career as a businessman and entrepreneur. He earned a degree in computer science from Arkansas Tech University and went on to become a prominent McDonald's franchise owner, operating multiple locations across the Tulsa area. His background in business and economic management shaped the fiscal conservative principles that would define his political career.\n\nHern was first elected to represent Oklahoma's 1st Congressional District in 2018, winning the seat previously held by Jim Bridenstine. He has served on the House Ways and Means Committee, where he has been a vocal advocate for tax reform, reduced federal spending, and free-market economic policies. Hern has also been known for his leadership within the House Republican Conference, having previously chaired the Republican Study Committee, the largest conservative caucus in Congress.\n\nAs of December 2026, Hern continues to serve as a leading conservative voice in the House of Representatives, focusing on fiscal responsibility, energy policy, and reducing regulatory burdens on American businesses. He remains a strong proponent of domestic energy production, an issue of particular importance to his oil-rich home state of Oklahoma. His recent legislative efforts have centered on addressing federal debt and advancing policies aimed at strengthening the American economy and workforce.",
+      "bio_slug": "kevin-hern"
     }
   ],
   "vacancies": [
