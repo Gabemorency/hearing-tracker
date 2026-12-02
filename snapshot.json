@@ -9,15 +9,18 @@
     "topic": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
     "details": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
     "witnesses": [
-      "The Honorable Travis Hill, Chairman, Federal Deposit Insurance Corporation",
-      "The Honorable Michelle Bowman, Vice Chair for Supervision, Board of Governors of the Federal Reserve System",
-      "The Honorable Jonathan Gould, Comptroller, Office of the Comptroller of the Currency",
-      "The Honorable John Crews, Chairman, National Credit Union Administration",
-      "Witnesses not yet publicly posted"
+      "Mr. Tom Feltner, Associate Director of Consumer Policy, Americans for Financial Reform",
+      "Witnesses not yet publicly posted",
+      "Mr. Erik Syvertsen, Chief Executive Officer and President, AngelList Asset Management",
+      "Mr. Jim Johnson, President, Banking, FIS",
+      "Ms. Erica Khalili, Co-Founder and Chief Legal & Risk Officer, Lead Bank",
+      "Mr. Blake Breathitt, Global Head of Strategy, Adyen"
     ],
     "cancelled": false,
-    "changes": [],
-    "link": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411254"
+    "changes": [
+      "Witnesses added: Mr. Erik Syvertsen, Chief Executive Officer and President, AngelList Asset Management, Mr. Tom Feltner, Associate Director of Consumer Policy, Americans for Financial Reform +3 more \u00b7 Dec 2, 5:36 AM"
+    ],
+    "link": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411250"
   },
   "House|Subcommittee on the Constitution and Lim|10:00 AM ET": {
     "chamber": "House",
@@ -98,49 +101,5 @@
     "cancelled": false,
     "changes": [],
     "link": "https://foreignaffairs.house.gov/hearings/"
-  },
-  "House|Subcommittee on Courts, Intellectual Pro|10:00 AM ET": {
-    "chamber": "House",
-    "committee": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
-    "chair": "Sen. Tom Cotton (R-AR), Chair \u00b7 Sen. Mark Warner (D-VA), Ranking Member",
-    "time": "10:00 AM ET",
-    "building": "Rayburn (RHOB)",
-    "room": "2141 RHOB",
-    "topic": "A Climate of Bias: How Environmental Activists Influence the Judiciary\u201d (Rescheduled)",
-    "witnesses": [],
-    "details": "",
-    "cancelled": true,
-    "changes": [],
-    "link": "https://judiciary.house.gov/hearings/"
-  },
-  "House|Subcommittee on Economic Growth, Tax, an|2:00 PM ET": {
-    "chamber": "House",
-    "committee": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
-    "chair": "Sen. Joni Ernst (R-IA), Chair \u00b7 Sen. Ed Markey (D-MA), Ranking Member",
-    "time": "2:00 PM ET",
-    "building": "Rayburn (RHOB)",
-    "room": "2360 RHOB",
-    "topic": "Beyond the Content: Small Businesses in America's Creator Economy.",
-    "witnesses": [],
-    "details": "",
-    "cancelled": false,
-    "changes": [],
-    "link": ""
-  },
-  "House|Committee on Financial Services|2:00 PM ET": {
-    "chamber": "House",
-    "committee": "Committee on Financial Services",
-    "chair": "About Us",
-    "time": "2:00 PM ET",
-    "building": "Rayburn (RHOB)",
-    "room": "2220 RHOB",
-    "topic": "The Semi-Annual Report of the Bureau of Consumer Financial Protection",
-    "witnesses": [
-      "The Honorable Russell Vought, Acting Director, Consumer Financial Protection Bureau"
-    ],
-    "details": "",
-    "cancelled": false,
-    "changes": [],
-    "link": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411175"
   }
 }
