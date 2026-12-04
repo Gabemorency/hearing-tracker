@@ -239,9 +239,6 @@
   "119504": "Committee on House Administration",
   "118857": "Committee on Rules",
   "119501": "Committee on Education and Workforce",
-  "119604": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)",
-  "119605": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
-  "119606": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
   "119555": "Middle East and North Africa Subcommittee (Committee on Foreign Affairs)",
   "119560": "Subcommittee on National Security, Department of State, and Related Programs (Committee on Appropriations)",
   "119563": "Subcommittee on Investigations and Oversight (Committee on Science, Space, and Technology)",
@@ -344,5 +341,14 @@
   "119600": "Committee on Veterans' Affairs",
   "119601": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119608": "Committee on Foreign Affairs",
-  "119599": "Committee on Veterans' Affairs"
+  "119599": "Committee on Veterans' Affairs",
+  "119613": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)",
+  "119634": "Committee on Education and Workforce",
+  "119635": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
+  "119637": "Committee on Ways and Means",
+  "119631": "Committee on Veterans' Affairs",
+  "119636": "Subcommittee on Transportation and Maritime Security (Committee on Homeland Security)",
+  "119604": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)",
+  "119605": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
+  "119606": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)"
 }
