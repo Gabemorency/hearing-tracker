@@ -239,9 +239,6 @@
   "119504": "Committee on House Administration",
   "118857": "Committee on Rules",
   "119501": "Committee on Education and Workforce",
-  "119609": "Permanent Select Committee on Intelligence",
-  "118861": "Committee on Rules",
-  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)",
   "119518": "Committee on Energy and Commerce",
   "119562": "Committee on Natural Resources",
   "119567": "Committee on Oversight and Government Reform",
@@ -350,5 +347,8 @@
   "119507": "Subcommittee on Federal Lands (Committee on Natural Resources)",
   "119561": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
   "118858": "Committee on Rules",
-  "119508": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)"
+  "119508": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)",
+  "119609": "Permanent Select Committee on Intelligence",
+  "118861": "Committee on Rules",
+  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)"
 }
