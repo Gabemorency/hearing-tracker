@@ -1,5 +1,141 @@
 {
-  "date": "2026-12-07",
-  "generated": "3:46 AM ET · Saturday, December 5, 2026",
-  "hearings": []
+  "date": "2026-12-09",
+  "generated": "6:38 AM ET · Tuesday, December 8, 2026",
+  "hearings": [
+    {
+      "chamber": "House",
+      "committee": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
+      "chair": "",
+      "time": "10:00 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2172 RHOB",
+      "topic": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
+      "details": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Committee on Small Business",
+      "chair": "",
+      "time": "10:00 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2360 RHOB",
+      "topic": "Protecting What You Make: Safeguarding America’s Intellectual Property.",
+      "details": "Protecting What You Make: Safeguarding America’s Intellectual Property.",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Committee on Agriculture",
+      "chair": "",
+      "time": "10:00 AM ET",
+      "building": "Longworth (LHOB)",
+      "room": "1300 LHOB",
+      "topic": "For the Purpose of Receiving Testimony from Dr. Scott Hutchins, Under Secretary of Research, Education, and Economics",
+      "details": "For the Purpose of Receiving Testimony from Dr. Scott Hutchins, Under Secretary of Research, Education, and Economics",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Permanent Select Committee on Intelligence",
+      "chair": "",
+      "time": "10:00 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "----- CAPITOL",
+      "topic": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
+      "details": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": true,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
+      "chair": "",
+      "time": "10:15 AM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2175 RHOB",
+      "topic": "The Perfect Child: Big Bills, Bigger Questions",
+      "details": "Subcommittee on Health, Employment, Labor, and Pensions",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Committee on Rules",
+      "chair": "",
+      "time": "12:00 PM ET",
+      "building": "Capitol",
+      "room": "H-313 CAPITOL",
+      "topic": "S. 4668 – Protect College Sports Act of 2026",
+      "details": "S. 4668 – Protect College Sports Act of 2026",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Subcommittee on Federal Lands (Committee on Natural Resources)",
+      "chair": "",
+      "time": "2:00 PM ET",
+      "building": "Longworth (LHOB)",
+      "room": "1324 LHOB",
+      "topic": "Legislative Hearing on: H.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025” ; H.R. 4328 (Rep. Hageman), “Wyoming Education Trust Modernization Act” ; H.R. 4924 (Rep. Graves), “Rail",
+      "details": "Legislative Hearing on: H.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025” ; H.R. 4328 (Rep. Hageman), “Wyoming Education Trust Modernization Act” ; H.R. 4924 (Rep. Graves), “Rail",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "Europe Subcommittee (Committee on Foreign Affairs)",
+      "chair": "",
+      "time": "2:00 PM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2172 RHOB",
+      "topic": "Escalation and Looming Threats: Immediate Security Challenges in the Baltic States",
+      "details": "Escalation and Looming Threats: Immediate Security Challenges in the Baltic States",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    },
+    {
+      "chamber": "House",
+      "committee": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
+      "chair": "",
+      "time": "2:00 PM ET",
+      "building": "Rayburn (RHOB)",
+      "room": "2200 RHOB",
+      "topic": "The Rise of Robotics: The Next Front in the AI Arms Race",
+      "details": "The Rise of Robotics: The Next Front in the AI Arms Race",
+      "witnesses": [
+        "Witnesses not yet publicly posted"
+      ],
+      "cancelled": false,
+      "changes": []
+    }
+  ]
 }
