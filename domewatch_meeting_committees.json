@@ -250,9 +250,6 @@
   "119520": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119522": "Committee on Financial Services",
   "119524": "Subcommittee on Rural Development, Energy, and Supply Chains (Committee on Small Business)",
-  "119618": "Europe Subcommittee (Committee on Foreign Affairs)",
-  "119622": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
-  "119612": "Committee on Science, Space, and Technology",
   "119527": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
   "119530": "Committee on Ways and Means",
   "119517": "Committee on Veterans' Affairs",
@@ -351,5 +348,11 @@
   "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
   "119620": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
   "119614": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)Subcommittee on Oversight, Investigations, and Accountability (Committee on Homeland Security)",
-  "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)"
+  "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)",
+  "119641": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
+  "119639": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
+  "119640": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+  "119618": "Europe Subcommittee (Committee on Foreign Affairs)",
+  "119622": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
+  "119612": "Committee on Science, Space, and Technology"
 }
