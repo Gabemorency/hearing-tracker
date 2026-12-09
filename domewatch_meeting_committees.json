@@ -241,8 +241,6 @@
   "119501": "Committee on Education and Workforce",
   "119518": "Committee on Energy and Commerce",
   "119513": "Permanent Select Committee on Intelligence",
-  "119620": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
-  "119614": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)Subcommittee on Oversight, Investigations, and Accountability (Committee on Homeland Security)",
   "119515": "Middle East and North Africa Subcommittee (Committee on Foreign Affairs)",
   "119516": "Subcommittee on Immigration Integrity, Security, and Enforcement (Committee on the Judiciary)",
   "119514": "Subcommittee on Early Childhood, Elementary, and Secondary Education (Committee on Education and Workforce)",
@@ -252,7 +250,6 @@
   "119520": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119522": "Committee on Financial Services",
   "119524": "Subcommittee on Rural Development, Energy, and Supply Chains (Committee on Small Business)",
-  "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)",
   "119618": "Europe Subcommittee (Committee on Foreign Affairs)",
   "119622": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
   "119612": "Committee on Science, Space, and Technology",
@@ -351,5 +348,8 @@
   "118863": "Committee on Rules",
   "119616": "Committee on Financial Services",
   "119610": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
-  "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)"
+  "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
+  "119620": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
+  "119614": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)Subcommittee on Oversight, Investigations, and Accountability (Committee on Homeland Security)",
+  "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)"
 }
