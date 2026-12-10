@@ -5302,5 +5302,148 @@
       }
     ],
     "inSession": true
+  },
+  "2026-12-10": {
+    "hearings": [
+      {
+        "chamber": "House",
+        "committee": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
+        "chair": "Rep. Brian Mast (R-FL), Chair · Rep. Gregory Meeks (D-NY), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2172 RHOB",
+        "topic": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals (Rescheduled)",
+        "details": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals (Rescheduled)",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": true,
+        "changes": [
+          "CANCELLED · Dec 9, 12:46 PM"
+        ],
+        "link": "https://foreignaffairs.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)",
+        "chair": "Sen. Rand Paul (R-KY), Chair · Sen. Gary Peters (D-MI), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Cannon (CHOB)",
+        "room": "310 CHOB",
+        "topic": "Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident",
+        "details": "Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://homeland.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Education and Workforce",
+        "chair": "Rep. Tim Walberg (R-MI), Chair · Rep. Bobby Scott (D-VA), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2175 RHOB",
+        "topic": "From Red Tape to Results: Reforming College Accreditation",
+        "details": "From Red Tape to Results: Reforming College Accreditation",
+        "witnesses": [
+          "Witnesses not yet publicly posted",
+          "The Honorable Nicholas Kent, Under Secretary of Education, U.S. Department of Education"
+        ],
+        "cancelled": false,
+        "changes": [
+          "Witness added: The Honorable Nicholas Kent, Under Secretary of Education, U.S. Department of Education · Dec 10, 2:29 AM"
+        ],
+        "link": "https://edworkforce.house.gov/calendar/eventsingle.aspx?EventID=413926"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
+        "chair": "Sen. Tom Cotton (R-AR), Chair · Sen. Mark Warner (D-VA), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2141 RHOB",
+        "topic": "Agents of Change: The Current State of Artificial Intelligence Policy",
+        "details": "Agents of Change: The Current State of Artificial Intelligence Policy",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [
+          "Room changed to 2141 RHOB · Dec 10, 2:29 AM",
+          "Location changed to Rayburn (RHOB) · Dec 10, 2:29 AM"
+        ],
+        "link": "https://judiciary.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Ways and Means",
+        "chair": "THE COMMITTEE",
+        "time": "10:00 AM ET",
+        "building": "Longworth (LHOB)",
+        "room": "1100 LHOB",
+        "topic": "Tax Policy and the American Film and Television Industries",
+        "details": "Tax Policy and the American Film and Television Industries",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://waysandmeans.house.gov/event/full-committee-hearing-on-tax-policy-and-the-american-film-and-television-industries/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Veterans' Affairs",
+        "chair": "Sen. Jerry Moran (R-KS), Chair · Sen. Richard Blumenthal (D-CT), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Cannon (CHOB)",
+        "room": "360 CHOB",
+        "topic": "Beyond Go-Live: VA Electronic Health Record Modernization Status Update",
+        "details": "Beyond Go-Live: VA Electronic Health Record Modernization Status Update",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://veterans.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Permanent Select Committee on Intelligence",
+        "chair": "Sen. Tom Cotton (R-AR), Chair · Sen. Mark Warner (D-VA), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Off-site",
+        "room": "----- CAPITOL",
+        "topic": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
+        "details": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": true,
+        "changes": [
+          "Location changed to Off-site · Dec 10, 2:29 AM"
+        ],
+        "link": ""
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Transportation and Maritime Security (Committee on Homeland Security)",
+        "chair": "Sen. Rand Paul (R-KY), Chair · Sen. Gary Peters (D-MI), Ranking Member",
+        "time": "2:00 PM ET",
+        "building": "Cannon (CHOB)",
+        "room": "310 CHOB",
+        "topic": "Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup",
+        "details": "Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://homeland.house.gov/hearings/"
+      }
+    ],
+    "inSession": false
   }
 }
