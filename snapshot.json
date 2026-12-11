@@ -1,4 +1,18 @@
 {
+  "House|Committee on Transportation and Infrastr|10:00 AM ET": {
+    "chamber": "House",
+    "committee": "Committee on Transportation and Infrastructure",
+    "chair": "",
+    "time": "10:00 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "2167 RHOB",
+    "topic": "H.R. 11242, the Coast Guard Support and Marine Safety Improvement Act of 2026",
+    "witnesses": [],
+    "details": "",
+    "cancelled": false,
+    "changes": [],
+    "link": "https://transportation.house.gov/hearings/"
+  },
   "House|East Asia and Pacific Subcommittee (Comm|10:00 AM ET": {
     "chamber": "House",
     "committee": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
@@ -7,10 +21,8 @@
     "building": "Rayburn (RHOB)",
     "room": "2172 RHOB",
     "topic": "The Hidden Chokepoint: China\u2019s Dominance in Pharmaceuticals (Rescheduled)",
-    "details": "The Hidden Chokepoint: China\u2019s Dominance in Pharmaceuticals (Rescheduled)",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": true,
     "changes": [
       "CANCELLED \u00b7 Dec 9, 12:46 PM"
@@ -25,10 +37,8 @@
     "building": "Cannon (CHOB)",
     "room": "310 CHOB",
     "topic": "Not If, But When: Frontier AI, Encryption Risks, and America\u2019s Readiness for a Major Incident",
-    "details": "Not If, But When: Frontier AI, Encryption Risks, and America\u2019s Readiness for a Major Incident",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": false,
     "changes": [],
     "link": "https://homeland.house.gov/hearings/"
@@ -41,11 +51,10 @@
     "building": "Rayburn (RHOB)",
     "room": "2175 RHOB",
     "topic": "From Red Tape to Results: Reforming College Accreditation",
-    "details": "From Red Tape to Results: Reforming College Accreditation",
     "witnesses": [
-      "Witnesses not yet publicly posted",
       "The Honorable Nicholas Kent, Under Secretary of Education, U.S. Department of Education"
     ],
+    "details": "",
     "cancelled": false,
     "changes": [
       "Witness added: The Honorable Nicholas Kent, Under Secretary of Education, U.S. Department of Education \u00b7 Dec 10, 2:29 AM"
@@ -60,10 +69,8 @@
     "building": "Rayburn (RHOB)",
     "room": "2141 RHOB",
     "topic": "Agents of Change: The Current State of Artificial Intelligence Policy",
-    "details": "Agents of Change: The Current State of Artificial Intelligence Policy",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": false,
     "changes": [
       "Room changed to 2141 RHOB \u00b7 Dec 10, 2:29 AM",
@@ -79,10 +86,8 @@
     "building": "Longworth (LHOB)",
     "room": "1100 LHOB",
     "topic": "Tax Policy and the American Film and Television Industries",
-    "details": "Tax Policy and the American Film and Television Industries",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": false,
     "changes": [],
     "link": "https://waysandmeans.house.gov/event/full-committee-hearing-on-tax-policy-and-the-american-film-and-television-industries/"
@@ -95,10 +100,8 @@
     "building": "Cannon (CHOB)",
     "room": "360 CHOB",
     "topic": "Beyond Go-Live: VA Electronic Health Record Modernization Status Update",
-    "details": "Beyond Go-Live: VA Electronic Health Record Modernization Status Update",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": false,
     "changes": [],
     "link": "https://veterans.house.gov/hearings/"
@@ -111,10 +114,8 @@
     "building": "Off-site",
     "room": "----- CAPITOL",
     "topic": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
-    "details": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED) (Rescheduled)",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": true,
     "changes": [
       "Location changed to Off-site \u00b7 Dec 10, 2:29 AM"
@@ -129,10 +130,8 @@
     "building": "Cannon (CHOB)",
     "room": "310 CHOB",
     "topic": "Emerging Drone Threats and the Security of America\u2019s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup",
-    "details": "Emerging Drone Threats and the Security of America\u2019s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup",
-    "witnesses": [
-      "Witnesses not yet publicly posted"
-    ],
+    "witnesses": [],
+    "details": "",
     "cancelled": false,
     "changes": [],
     "link": "https://homeland.house.gov/hearings/"
