@@ -262,9 +262,6 @@
   "119534": "Subcommittee on Communications and Technology (Committee on Energy and Commerce)",
   "119531": "Committee on Veterans' Affairs",
   "119533": "Subcommittee on Defense (Committee on Appropriations)",
-  "119611": "Committee on Ethics",
-  "119554": "Europe Subcommittee (Committee on Foreign Affairs)",
-  "119556": "Committee on Science, Space, and Technology",
   "119557": "Subcommittee on Health Care and Financial Services (Committee on Oversight and Government Reform)",
   "119544": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
   "119549": "Subcommittee on Health (Committee on Energy and Commerce)",
@@ -357,5 +354,8 @@
   "118856": "Committee on Rules",
   "119546": "Committee on Financial Services",
   "119548": "Subcommittee on Transportation, and Housing and Urban Development, and Related Agencies (Committee on Appropriations)",
-  "119550": "Subcommittee on Energy (Committee on Energy and Commerce)"
+  "119550": "Subcommittee on Energy (Committee on Energy and Commerce)",
+  "119611": "Committee on Ethics",
+  "119554": "Europe Subcommittee (Committee on Foreign Affairs)",
+  "119556": "Committee on Science, Space, and Technology"
 }
