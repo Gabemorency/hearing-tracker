@@ -1,1 +1,18 @@
-{}
+{
+  "House|Committee on Rules|4:00 PM ET": {
+    "chamber": "House",
+    "committee": "Committee on Rules",
+    "chair": "Sen. Amy Klobuchar (D-MN) \u00b7 Sen. Deb Fischer (R-NE), Chair",
+    "time": "4:00 PM ET",
+    "building": "Capitol",
+    "room": "H-313 CAPITOL",
+    "topic": "S. 4668 \u2013 Protect College Sports Act of 2026; H.R. 11244 \u2013 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 \u2013 Foreign Intelligence Accountability Act",
+    "details": "S. 4668 \u2013 Protect College Sports Act of 2026; H.R. 11244 \u2013 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 \u2013 Foreign Intelligence Accountability Act",
+    "witnesses": [
+      "Witnesses not yet publicly posted"
+    ],
+    "cancelled": false,
+    "changes": [],
+    "link": ""
+  }
+}
