@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated": "10:29 AM ET",
+  "date": "2026-12-15",
+  "generated": "3:08 PM ET",
   "senators": [
     {
       "bioguide_id": "G000386",
@@ -11575,6 +11575,27 @@
       "bio_slug": "ron-wyden"
     },
     {
+      "bioguide_id": "B000944",
+      "name": "Sherrod Brown",
+      "first": "Sherrod",
+      "last": "Brown",
+      "nickname": "",
+      "chamber": "senate",
+      "state": "OH",
+      "party": "Democrat",
+      "party_short": "D",
+      "party_class": "dem",
+      "district": "",
+      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/B000944.jpg",
+      "initials": "SB",
+      "leadership": null,
+      "committees": [],
+      "caucuses": [],
+      "delegate": false,
+      "bio": "",
+      "bio_slug": "sherrod-brown"
+    },
+    {
       "bioguide_id": "H001082",
       "name": "Kevin Hern",
       "first": "Kevin",
@@ -11913,147 +11934,6 @@
       "delegate": false,
       "bio": "James Conley Justice II was born on April 27, 1951, in Lewisburg, West Virginia, and grew up in that state. He earned his undergraduate degree from Marshall University in 1973 and his MBA from Marshall in 1974, and built a sprawling business empire in coal, agriculture, and real estate, becoming one of the wealthiest people in West Virginia. He served as Governor of West Virginia from 2017 to 2025, switching from the Democratic Party to the Republican Party in 2017.\n\nJustice was elected to the U.S. Senate in 2024, winning the seat vacated by retiring Democrat Joe Manchin with Donald Trump's endorsement. He had no prior legislative experience before winning the Senate seat.\n\nJustice is the junior senator from West Virginia and focuses on West Virginia's coal and natural resources economy, fiscal conservatism, and supporting the Trump administration's energy and regulatory agenda. He is one of the wealthiest members of the Senate and brings a business perspective to economic and energy policy debates.",
       "bio_slug": "james-c-justice"
-    },
-    {
-      "bioguide_id": "H001104",
-      "name": "Jon Husted",
-      "first": "Jon",
-      "last": "Husted",
-      "nickname": "",
-      "chamber": "senate",
-      "state": "OH",
-      "party": "Republican",
-      "party_short": "R",
-      "party_class": "rep",
-      "district": "",
-      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/H001104.jpg",
-      "initials": "JH",
-      "leadership": null,
-      "committees": [
-        {
-          "committee": "Senate Committee on Appropriations",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 14,
-          "is_full_committee": true
-        },
-        {
-          "committee": "Senate Committee on Appropriations — Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 8,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Appropriations — Financial Services and General Government",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 4,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Appropriations — Department of Interior, Environment, and Related Agencies",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Appropriations — Departments of Labor, Health and Human Services, and Education, and Related Agencies",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 8,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Appropriations — Legislative Branch",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 3,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Appropriations — State, Foreign Operations, and Related Programs",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Environment and Public Works",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 9,
-          "is_full_committee": true
-        },
-        {
-          "committee": "Senate Committee on Environment and Public Works — Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 4,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Environment and Public Works — Clean Air, Climate, and Nuclear Innovation and Safety",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Environment and Public Works — Fisheries, Water, and Wildlife",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 10,
-          "is_full_committee": true
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions — Education and the American Family",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions — Employment and Workplace Safety",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Health, Education, Labor, and Pensions — Primary Health and Retirement Security",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": false
-        },
-        {
-          "committee": "Senate Committee on Small Business and Entrepreneurship",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 10,
-          "is_full_committee": true
-        },
-        {
-          "committee": "Senate Special Committee on Aging",
-          "chamber": "Senate",
-          "role": "Member",
-          "rank": 7,
-          "is_full_committee": true
-        }
-      ],
-      "caucuses": [],
-      "delegate": false,
-      "bio": "Jon Husted was born on June 5, 1968, in Huron, Ohio, and grew up in that state. He earned his undergraduate degree from Ohio University in 1991 and worked in business before entering politics, serving in the Ohio House of Representatives from 2001 to 2009 including as Speaker, then as Ohio Secretary of State from 2011 to 2019, and then as Lieutenant Governor of Ohio under Mike DeWine from 2019 to 2025.\n\nHusted was appointed to the U.S. Senate in January 2025 by Governor Mike DeWine to fill the vacancy when JD Vance became Vice President, and won a special election in 2026 to complete the term.\n\nHusted is the junior senator from Ohio and focuses on economic development, manufacturing in Ohio's industrial economy, technology and innovation, and election integrity issues from his background as Secretary of State. He serves on committees dealing with commerce and economic issues.",
-      "bio_slug": "jon-husted"
     },
     {
       "bioguide_id": "M001244",
