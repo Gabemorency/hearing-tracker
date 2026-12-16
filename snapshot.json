@@ -1,18 +1,98 @@
 {
-  "House|Committee on Rules|4:00 PM ET": {
+  "House|Select Committee on the Strategic Compet|10:00 AM ET": {
     "chamber": "House",
-    "committee": "Committee on Rules",
-    "chair": "Sen. Amy Klobuchar (D-MN) \u00b7 Sen. Deb Fischer (R-NE), Chair",
-    "time": "4:00 PM ET",
-    "building": "Capitol",
-    "room": "H-313 CAPITOL",
-    "topic": "S. 4668 \u2013 Protect College Sports Act of 2026; H.R. 11244 \u2013 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 \u2013 Foreign Intelligence Accountability Act",
-    "details": "S. 4668 \u2013 Protect College Sports Act of 2026; H.R. 11244 \u2013 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 \u2013 Foreign Intelligence Accountability Act",
+    "committee": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa",
+    "chair": "",
+    "time": "10:00 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "HVC 210 CAPITOL",
+    "topic": "American Strength and Our Enduring Competition with the CCP",
+    "details": "American Strength and Our Enduring Competition with the CCP",
     "witnesses": [
       "Witnesses not yet publicly posted"
     ],
     "cancelled": false,
     "changes": [],
     "link": ""
+  },
+  "House|Committee on Agriculture|10:00 AM ET": {
+    "chamber": "House",
+    "committee": "Committee on Agriculture",
+    "chair": "Sen. John Boozman (R-AR), Chair \u00b7 Sen. Amy Klobuchar (D-MN), Ranking Member",
+    "time": "10:00 AM ET",
+    "building": "Longworth (LHOB)",
+    "room": "1300 LHOB",
+    "topic": "For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture",
+    "details": "For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture",
+    "witnesses": [
+      "Witnesses not yet publicly posted"
+    ],
+    "cancelled": false,
+    "changes": [],
+    "link": "https://agriculture.house.gov/calendar/"
+  },
+  "House|Committee on Science, Space, and Technol|10:00 AM ET": {
+    "chamber": "House",
+    "committee": "Committee on Science, Space, and Technology",
+    "chair": "",
+    "time": "10:00 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "2318 RHOB",
+    "topic": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+    "details": "12/1/26\t2:00 PM\tResearch and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+    "witnesses": [
+      "Witnesses not yet publicly posted"
+    ],
+    "cancelled": false,
+    "changes": [],
+    "link": "https://science.house.gov/hearings"
+  },
+  "House|Subcommittee on Higher Education and Wor|10:15 AM ET": {
+    "chamber": "House",
+    "committee": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
+    "chair": "Rep. Tim Walberg (R-MI), Chair \u00b7 Rep. Bobby Scott (D-VA), Ranking Member",
+    "time": "10:15 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "2175 RHOB",
+    "topic": "Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell",
+    "details": "Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell",
+    "witnesses": [
+      "Mr. Brandon Rees, Deputy Director, Corporations and Capital Markets, American Federation of Labor and Congress of Industrial Organizations (AFL-CIO)",
+      "Witnesses not yet publicly posted",
+      "Mrs. Laura Delgado, Operations Supervisor, Proponent",
+      "Mrs. Rachel Hockenberger, Chief Executive Officer, Parman Holdings Corporation",
+      "Mr. Keith Dixon, Supply Chain Director, AMBAC International"
+    ],
+    "cancelled": false,
+    "changes": [],
+    "link": "https://edworkforce.house.gov/calendar/eventsingle.aspx?EventID=413937"
+  },
+  "House|Committee on Transportation and Infrastr|10:00 AM ET": {
+    "chamber": "House",
+    "committee": "Committee on Transportation and Infrastructure",
+    "chair": "",
+    "time": "10:00 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "2167 RHOB",
+    "topic": "Industry Perspectives: Congress's Efforts to Improve Aviation",
+    "witnesses": [],
+    "details": "",
+    "cancelled": false,
+    "changes": [],
+    "link": "https://transportation.house.gov/hearings/"
+  },
+  "House|Subcommittee on Delivering on Government|10:00 AM ET": {
+    "chamber": "House",
+    "committee": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
+    "chair": "James Comer",
+    "time": "10:00 AM ET",
+    "building": "Rayburn (RHOB)",
+    "room": "2154 RHOB",
+    "topic": "Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs",
+    "witnesses": [],
+    "details": "",
+    "cancelled": false,
+    "changes": [],
+    "link": "https://oversight.house.gov/hearings/"
   }
 }

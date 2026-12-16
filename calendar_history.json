@@ -5494,5 +5494,106 @@
       }
     ],
     "inSession": false
+  },
+  "2026-12-15": {
+    "hearings": [
+      {
+        "chamber": "House",
+        "committee": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa",
+        "chair": "",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "HVC 210 CAPITOL",
+        "topic": "American Strength and Our Enduring Competition with the CCP",
+        "details": "American Strength and Our Enduring Competition with the CCP",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": ""
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Agriculture",
+        "chair": "Sen. John Boozman (R-AR), Chair · Sen. Amy Klobuchar (D-MN), Ranking Member",
+        "time": "10:00 AM ET",
+        "building": "Longworth (LHOB)",
+        "room": "1300 LHOB",
+        "topic": "For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture",
+        "details": "For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://agriculture.house.gov/calendar/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Science, Space, and Technology",
+        "chair": "",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2318 RHOB",
+        "topic": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+        "details": "12/1/26\t2:00 PM\tResearch and Technology Subcommittee Hearing - Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+        "witnesses": [
+          "Witnesses not yet publicly posted"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://science.house.gov/hearings"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
+        "chair": "Rep. Tim Walberg (R-MI), Chair · Rep. Bobby Scott (D-VA), Ranking Member",
+        "time": "10:15 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2175 RHOB",
+        "topic": "Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell",
+        "details": "Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell",
+        "witnesses": [
+          "Mr. Brandon Rees, Deputy Director, Corporations and Capital Markets, American Federation of Labor and Congress of Industrial Organizations (AFL-CIO)",
+          "Witnesses not yet publicly posted",
+          "Mrs. Laura Delgado, Operations Supervisor, Proponent",
+          "Mrs. Rachel Hockenberger, Chief Executive Officer, Parman Holdings Corporation",
+          "Mr. Keith Dixon, Supply Chain Director, AMBAC International"
+        ],
+        "cancelled": false,
+        "changes": [],
+        "link": "https://edworkforce.house.gov/calendar/eventsingle.aspx?EventID=413937"
+      },
+      {
+        "chamber": "House",
+        "committee": "Committee on Transportation and Infrastructure",
+        "chair": "",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2167 RHOB",
+        "topic": "Industry Perspectives: Congress's Efforts to Improve Aviation",
+        "witnesses": [],
+        "details": "",
+        "cancelled": false,
+        "changes": [],
+        "link": "https://transportation.house.gov/hearings/"
+      },
+      {
+        "chamber": "House",
+        "committee": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
+        "chair": "James Comer",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2154 RHOB",
+        "topic": "Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs",
+        "witnesses": [],
+        "details": "",
+        "cancelled": false,
+        "changes": [],
+        "link": "https://oversight.house.gov/hearings/"
+      }
+    ],
+    "inSession": true
   }
 }
