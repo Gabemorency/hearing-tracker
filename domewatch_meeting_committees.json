@@ -266,9 +266,6 @@
   "119559": "Committee on Agriculture",
   "119529": "Subcommittee on Water, Wildlife and Fisheries (Committee on Natural Resources)",
   "119537": "Committee on Homeland Security",
-  "119628": "Committee on Small Business",
-  "119630": "Committee on Agriculture",
-  "119632": "Permanent Select Committee on Intelligence",
   "119629": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
   "119591": "Subcommittee on Federal Lands (Committee on Natural Resources)",
   "119626": "Europe Subcommittee (Committee on Foreign Affairs)",
@@ -358,5 +355,8 @@
   "119596": "Subcommittee on Health (Committee on Veterans' Affairs)",
   "119590": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
   "119592": "Africa Subcommittee (Committee on Foreign Affairs)",
-  "119625": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)"
+  "119625": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
+  "119628": "Committee on Small Business",
+  "119630": "Committee on Agriculture",
+  "119632": "Permanent Select Committee on Intelligence"
 }
