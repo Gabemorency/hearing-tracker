@@ -266,9 +266,6 @@
   "119559": "Committee on Agriculture",
   "119529": "Subcommittee on Water, Wildlife and Fisheries (Committee on Natural Resources)",
   "119537": "Committee on Homeland Security",
-  "119599": "Committee on Veterans' Affairs",
-  "119613": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)",
-  "119634": "Committee on Education and Workforce",
   "119635": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119637": "Committee on Ways and Means",
   "119631": "Committee on Veterans' Affairs",
@@ -358,5 +355,8 @@
   "119598": "Subcommittee on Commodity Markets, Digital Assets, and Rural Development (Committee on Agriculture)",
   "119600": "Committee on Veterans' Affairs",
   "119601": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
-  "119608": "Committee on Foreign Affairs"
+  "119608": "Committee on Foreign Affairs",
+  "119599": "Committee on Veterans' Affairs",
+  "119613": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)",
+  "119634": "Committee on Education and Workforce"
 }
