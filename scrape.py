@@ -778,6 +778,26 @@ async def scrape():
         except Exception as e:
             print(f"❌ Senate main: {e}")
 
+        # senate.gov blocks the Actions runner's headless browser (every
+        # Senate page times out or serves a challenge page), so the
+        # Congress.gov API is the dependable Senate source. Use it whenever
+        # the senate.gov page gave us nothing.
+        if not senate_from_main:
+            try:
+                from fetch_senate import fetch_meetings
+                day = now_et.date()
+                for h in fetch_meetings(day, day):
+                    h.pop("date", None)
+                    h.pop("type", None)
+                    h.pop("source", None)
+                    h["building"] = building_from_room(h["room"])
+                    h["chair"] = "" if "—" in h["committee"] else lookup_chair(h["committee"])
+                    senate_from_main.append(h)
+                    print(f"  Senate (congress.gov): {h['committee']} | {h['time']} | {h['room']}")
+                print(f"✅ Senate via congress.gov: {len(senate_from_main)} hearings")
+            except Exception as e:
+                print(f"::error::Senate schedule unavailable: senate.gov is blocked and congress.gov failed: {e}")
+
         scraped.extend(senate_from_main)
 
         # ── Committee pages — witnesses, chairs, PDFs, cancellations ─────────

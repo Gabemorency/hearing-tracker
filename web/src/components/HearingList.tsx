@@ -51,7 +51,7 @@ export default function HearingList({
           <div className="empty__title">{title}</div>
           <div className="empty__sub">{sub}</div>
         </div>
-        <SourceNote>Auto-updated every 2 hrs · docs.house.gov · senate.gov · Individual committee pages</SourceNote>
+        <SourceNote>Checked every 2 hours · docs.house.gov · Congress.gov (Senate) · committee sites</SourceNote>
       </div>
     );
   }
@@ -92,7 +92,7 @@ export default function HearingList({
             ))}
           </div>
         )}
-        <SourceNote>Auto-updated every 2 hrs · docs.house.gov · senate.gov · Individual committee pages</SourceNote>
+        <SourceNote>Checked every 2 hours · docs.house.gov · Congress.gov (Senate) · committee sites</SourceNote>
       </div>
     </>
   );

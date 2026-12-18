@@ -15,8 +15,8 @@ type WeekDay = {
 };
 
 export default function DashboardWeekStrip({ days }: { days: WeekDay[] }) {
-  const defaultOpen = days.find((d) => d.isToday)?.iso ?? null;
-  const [openIso, setOpenIso] = useState<string | null>(defaultOpen);
+  // Starts closed: today's hearings are already shown just above.
+  const [openIso, setOpenIso] = useState<string | null>(null);
   const openDay = days.find((d) => d.iso === openIso) ?? null;
 
   return (
@@ -42,10 +42,17 @@ export default function DashboardWeekStrip({ days }: { days: WeekDay[] }) {
             <div className="card-list" style={{ paddingTop: 10 }}>
               {openDay.hearings.length === 0 ? (
                 <div className="empty" style={{ padding: "20px 0" }}>
-                  No hearings recorded for this day.
+                  {openDay.isToday ? "No hearings today." : "Nothing on the published schedule yet for this day."}
                 </div>
               ) : (
-                openDay.hearings.map((h) => <HearingCard hearing={h} key={h.id} />)
+                <>
+                  {openDay.hearings.some((h) => h.scheduled) && (
+                    <div className="calendar-scheduled-note">From the published schedule. Times and rooms can still change.</div>
+                  )}
+                  {openDay.hearings.map((h) => (
+                    <HearingCard hearing={h} key={`${h.scheduled ? "s" : "h"}-${h.id}`} />
+                  ))}
+                </>
               )}
             </div>
           )}

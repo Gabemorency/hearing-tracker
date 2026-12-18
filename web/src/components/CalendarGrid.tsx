@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { groupByDate } from "@/lib/hearings";
 import Link from "next/link";
 import type { Hearing } from "@/lib/types";
 import HearingCard from "./HearingCard";
@@ -39,6 +40,7 @@ export default function CalendarGrid({
   hearings,
   labelsByDate,
   todayIso,
+  initialDay = null,
   prevMonth,
   nextMonth,
   monthLabel,
@@ -49,25 +51,20 @@ export default function CalendarGrid({
   hearings: Hearing[];
   labelsByDate: Record<string, string[]>;
   todayIso: string;
+  initialDay?: string | null;
   prevMonth: string;
   nextMonth: string;
   monthLabel: string;
 }) {
   const todayInView = cells.includes(todayIso) && Number(todayIso.slice(5, 7)) === month;
-  const [selected, setSelected] = useState<string | null>(todayInView ? todayIso : null);
+  const [selected, setSelected] = useState<string | null>(initialDay ?? (todayInView ? todayIso : null));
 
-  const hearingsByDate = useMemo(() => {
-    const m = new Map<string, Hearing[]>();
-    for (const h of hearings) {
-      const key = h.date ?? "unknown";
-      if (!m.has(key)) m.set(key, []);
-      m.get(key)!.push(h);
-    }
-    return m;
-  }, [hearings]);
+  const hearingsByDate = useMemo(() => groupByDate(hearings), [hearings]);
 
   const selectedHearings = selected ? (hearingsByDate.get(selected) ?? []) : [];
   const selectedLabels = selected ? (labelsByDate[selected] ?? []) : [];
+  const selectedCancelled = selectedHearings.filter((h) => h.cancelled).length;
+  const selectedActive = selectedHearings.length - selectedCancelled;
 
   return (
     <>
@@ -94,6 +91,7 @@ export default function CalendarGrid({
           const inMonth = Number(iso.slice(5, 7)) === month && Number(iso.slice(0, 4)) === year;
           const dayNum = Number(iso.slice(8, 10));
           const dayHearings = hearingsByDate.get(iso) ?? [];
+          const activeCount = dayHearings.filter((h) => !h.cancelled).length;
           const labels = labelsByDate[iso] ?? [];
           const isToday = iso === todayIso;
           const isSelected = iso === selected;
@@ -109,10 +107,12 @@ export default function CalendarGrid({
                 .filter(Boolean)
                 .join(" ")}
               onClick={() => setSelected(iso)}
+              aria-pressed={isSelected}
+              aria-label={`${dayLabel(iso)}: ${activeCount} hearing${activeCount !== 1 ? "s" : ""}${labels.length ? ` · ${labels.join(", ")}` : ""}`}
             >
               <span className="cal-cell__num">{dayNum}</span>
               <span className="cal-cell__meta">
-                {dayHearings.length > 0 && <span className="cal-cell__count">{dayHearings.length}</span>}
+                {activeCount > 0 && <span className="cal-cell__count">{activeCount}</span>}
                 {labels.length > 0 && <span className={`cal-cell__dot cal-cell__dot--${labelKind(priorityLabel(labels))}`} />}
               </span>
             </button>
@@ -140,20 +140,28 @@ export default function CalendarGrid({
                 )}
               </div>
               <div className="calendar-day-count">
-                {selectedHearings.length} hearing{selectedHearings.length !== 1 ? "s" : ""}
+                {selectedActive} hearing{selectedActive !== 1 ? "s" : ""}
+                {selectedCancelled > 0 ? ` · ${selectedCancelled} cancelled` : ""}
               </div>
             </div>
+            {selectedHearings.some((h) => h.scheduled) && (
+              <div className="calendar-scheduled-note">From the published schedule. Times and rooms can still change.</div>
+            )}
             {selectedHearings.length > 0 ? (
               <div className="card-list">
                 {selectedHearings.map((h) => (
-                  <HearingCard hearing={h} key={h.id} />
+                  <HearingCard hearing={h} key={`${h.scheduled ? "s" : "h"}-${h.id}`} />
                 ))}
               </div>
             ) : (
               <div className="empty empty--hero">
                 <CapitolIcon size={28} className="empty__icon" />
-                <div className="empty__title">No hearings recorded</div>
-                <div className="empty__sub">Nothing scheduled or recorded for this date.</div>
+                <div className="empty__title">{selected > todayIso ? "Nothing scheduled yet" : "No hearings recorded"}</div>
+                <div className="empty__sub">
+                  {selected > todayIso
+                    ? "Committees usually post hearings about a week ahead. Check back closer to the date."
+                    : "No committee hearings were held or recorded on this date."}
+                </div>
               </div>
             )}
           </>

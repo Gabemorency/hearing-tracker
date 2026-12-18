@@ -10,6 +10,7 @@ import { voteSlug } from "@/lib/votes";
 import { currentTerm, initials, partyClass } from "@/components/MemberCard";
 import { BoltIcon, CalendarGridIcon, ChevronIcon, VoteIcon, XIcon } from "@/components/icons";
 import { currentCongress, ordinal } from "@/lib/congress";
+import { groupByDate, nextUp as pickNextUp, nowMinutesET, sortByTime, withScheduled } from "@/lib/hearings";
 
 // Cached for 60s and re-fetched on the next request after that (ISR) —
 // hearings only update every 2 hours anyway, so this is well within
@@ -60,19 +61,18 @@ export default async function DashboardPage() {
     { data: leadershipRows },
     { data: activityHearings },
     { data: activityVotes },
+    { data: scheduledRows },
   ] = await Promise.all([
     supabase
       .from("hearings")
       .select("id, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes, link")
-      .eq("date", today)
-      .order("time", { ascending: true }),
+      .eq("date", today),
     supabase.from("domewatch_calendar").select("labels").eq("date", today).maybeSingle(),
     supabase
       .from("hearings")
       .select("id, date, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes, link")
       .gte("date", today)
-      .lte("date", weekEnd)
-      .order("time", { ascending: true }),
+      .lte("date", weekEnd),
     supabase.from("domewatch_calendar").select("date, labels").gte("date", today).lte("date", weekEnd),
     supabase
       .from("institutional_leadership")
@@ -92,18 +92,20 @@ export default async function DashboardPage() {
       .order("date", { ascending: false })
       .order("roll_number", { ascending: false })
       .limit(5),
+    supabase
+      .from("baseline_hearings")
+      .select("id, date, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes")
+      .gt("date", today)
+      .lte("date", weekEnd),
   ]);
 
-  const todayHearings = (todayData ?? []) as Hearing[];
+  const todayHearings = sortByTime((todayData ?? []) as Hearing[]);
   const todayLabels = (todayLabelRow?.labels ?? []) as string[];
-  const nextUp = todayHearings.find((h) => !h.cancelled) ?? null;
+  const next = pickNextUp(todayHearings, nowMinutesET(now));
 
-  const weekHearingsByDate = new Map<string, Hearing[]>();
-  for (const h of (weekHearings ?? []) as Hearing[]) {
-    const key = h.date ?? "unknown";
-    if (!weekHearingsByDate.has(key)) weekHearingsByDate.set(key, []);
-    weekHearingsByDate.get(key)!.push(h);
-  }
+  const weekHearingsByDate = groupByDate(
+    withScheduled((weekHearings ?? []) as Hearing[], (scheduledRows ?? []) as Hearing[], today),
+  );
   const weekLabelsByDate = new Map<string, string[]>();
   for (const row of weekLabels ?? []) {
     weekLabelsByDate.set(row.date, (row.labels ?? []) as string[]);
@@ -155,7 +157,7 @@ export default async function DashboardPage() {
       return {
         key: `hearing-${h.id}`,
         sortKey: h.updated_at ?? "",
-        href: `/calendar?month=${(h.date ?? today).slice(0, 7)}`,
+        href: `/calendar?day=${h.date ?? today}`,
         cancelled: isCancelled,
         title: h.committee,
         desc: lastChange,
@@ -189,14 +191,34 @@ export default async function DashboardPage() {
         <ErrorPanel message={todayError.message} />
       ) : (
         <>
-          <h2 style={{ marginTop: 0 }}>Next up today</h2>
-          {nextUp ? (
-            <HearingCard hearing={nextUp} />
+          <h2 style={{ marginTop: 0 }}>{next.hearing && next.live ? "Happening now" : "Next up today"}</h2>
+          {next.hearing ? (
+            <>
+              <HearingCard hearing={next.hearing} />
+              {todayHearings.length > 1 && (
+                <Link href="/hearings" className="dash-more-link">
+                  See all {todayHearings.length} of today&apos;s hearings →
+                </Link>
+              )}
+            </>
           ) : (
             <div className="panel" style={{ padding: "16px 18px" }}>
               <div className="row" style={{ border: "none", padding: 0 }}>
-                {todayLabels.length > 0 ? todayLabels.join(", ") : "No hearings scheduled today."}{" "}
-                <Link href="/hearings">See today&apos;s full list →</Link>
+                {"allDone" in next && next.allDone ? (
+                  <>
+                    Today&apos;s hearings have wrapped up.{" "}
+                    <Link href="/hearings">See what happened today →</Link>
+                  </>
+                ) : todayHearings.length > 0 ? (
+                  <>
+                    Everything on today&apos;s schedule was cancelled.{" "}
+                    <Link href="/hearings">See today&apos;s list →</Link>
+                  </>
+                ) : todayLabels.length > 0 ? (
+                  `${todayLabels.join(", ")} · No hearings scheduled today.`
+                ) : (
+                  "No hearings scheduled today."
+                )}
               </div>
             </div>
           )}

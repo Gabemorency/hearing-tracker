@@ -16,6 +16,9 @@ export type Hearing = {
   cancelled: boolean;
   changes: string[];
   link: string | null;
+  // True for a future day's hearing from the published schedule
+  // (baseline_hearings), not yet recorded on the day itself.
+  scheduled?: boolean;
 };
 
 export type MemberChamber = "House" | "Senate";

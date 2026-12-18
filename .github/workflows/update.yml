@@ -27,6 +27,8 @@ jobs:
         run: playwright install chromium
 
       - name: Run scraper
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
         run: python scrape.py
 
       - name: Fetch DomeWatch data
@@ -43,6 +45,14 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: python record_calendar_day.py
 
+      - name: Fill in any missed Senate hearings (last 45 days)
+        continue-on-error: true
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python backfill_senate.py 45
+
       - name: Inject API keys into HTML
         env:
           DOMEWATCH_API_KEY: ${{ secrets.DOMEWATCH_API_KEY }}
@@ -56,7 +66,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html snapshot.json domewatch_whip.json domewatch_meetings.json domewatch_floor.json domewatch_meeting_committees.json calendar_history.json
+          git add index.html snapshot.json domewatch_whip.json domewatch_meetings.json domewatch_floor.json domewatch_meeting_committees.json calendar_history.json senate_meetings_cache.json
           git diff --cached --quiet || git commit -m "Auto-update $(date -u '+%Y-%m-%d %H:%M UTC')"
           git pull --rebase
           git push

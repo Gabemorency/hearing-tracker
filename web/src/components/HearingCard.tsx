@@ -27,6 +27,15 @@ export default function HearingCard({ hearing: h }: { hearing: Hearing }) {
         .filter(Boolean)
         .join(" ")}
       onClick={() => setOpen((o) => !o)}
+      onKeyDown={(e) => {
+        if ((e.key === "Enter" || e.key === " ") && e.target === e.currentTarget) {
+          e.preventDefault();
+          setOpen((o) => !o);
+        }
+      }}
+      role="button"
+      tabIndex={0}
+      aria-expanded={open}
     >
       <div className="card-top">
         <div className="card-left">
@@ -37,6 +46,7 @@ export default function HearingCard({ hearing: h }: { hearing: Hearing }) {
                 <XIcon size={8} /> Cancelled
               </span>
             )}
+            {h.scheduled && !h.cancelled && <span className="tag tag-scheduled">Scheduled</span>}
             <span className="card-time">{h.time}</span>
           </div>
           <div className="card-committee">{h.committee}</div>

@@ -397,6 +397,23 @@ async def build():
         except Exception as e:
             print(f"❌ Senate: {e}")
 
+        # ── 2b. Senate via the Congress.gov API ──────────────────────────────
+        # senate.gov blocks the Actions runner, so this is the dependable
+        # Senate source. Added hearings dedupe against anything senate.gov
+        # did return (add_hearing ignores duplicates).
+        print(f"\n🏛  Senate — Congress.gov API")
+        try:
+            from fetch_senate import fetch_meetings
+            got = 0
+            for h in fetch_meetings(target_date, target_date):
+                add_hearing(make_hearing(h["chamber"], h["committee"], h["time"], h["room"],
+                                         h["topic"], details=h["details"],
+                                         witnesses=h["witnesses"], cancelled=h["cancelled"]))
+                got += 1
+            print(f"Senate via congress.gov: {got}")
+        except Exception as e:
+            print(f"::error::Senate schedule unavailable from congress.gov: {e}")
+
         # ── 3. Congress.gov weekly schedule (catches JEC, caucuses, extras) ──
         print(f"\n🏛  Congress.gov weekly schedule")
         try:

@@ -4,12 +4,13 @@ import Header from "@/components/Header";
 import StatsBar from "@/components/StatsBar";
 import HearingList from "@/components/HearingList";
 import ErrorPanel from "@/components/ErrorPanel";
+import { sortByTime } from "@/lib/hearings";
 
 // Cached for 60s (ISR) — hearings only update every 2 hours, so this is
 // well within freshness tolerance and makes repeat visits instant.
 export const revalidate = 60;
 
-function formatTimestamp(now: Date) {
+function formatTimestamp(now: Date, updated: Date | null) {
   const datePart = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/New_York",
     weekday: "long",
@@ -22,8 +23,9 @@ function formatTimestamp(now: Date) {
     hour: "numeric",
     minute: "2-digit",
     hour12: true,
-  }).format(now);
-  return `As of ${timePart} ET · ${datePart} · Updates every 2 hours · Schedules subject to change.`;
+  }).format(updated ?? now);
+  const lead = updated ? `Last updated ${timePart} ET` : "Checked every 2 hours";
+  return `${datePart} · ${lead} · Schedules can change.`;
 }
 
 export default async function HearingsPage() {
@@ -34,13 +36,14 @@ export default async function HearingsPage() {
   const [{ data, error }, { data: todayLabelRow }] = await Promise.all([
     supabase
       .from("hearings")
-      .select("id, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes, link")
-      .eq("date", today)
-      .order("time", { ascending: true }),
+      .select("id, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes, link, updated_at")
+      .eq("date", today),
     supabase.from("domewatch_calendar").select("labels").eq("date", today).maybeSingle(),
   ]);
 
-  const hearings = (data ?? []) as Hearing[];
+  const hearings = sortByTime((data ?? []) as Hearing[]);
+  const stamps = hearings.map((h) => h.updated_at).filter(Boolean) as string[];
+  const updated = stamps.length ? new Date(stamps.sort().at(-1)!) : null;
   const todayLabels = (todayLabelRow?.labels ?? []) as string[];
 
   const active = hearings.filter((h) => !h.cancelled).length;
@@ -50,7 +53,7 @@ export default async function HearingsPage() {
 
   return (
     <div className="page">
-      <Header title="Today's Hearings" timestamp={formatTimestamp(now)} />
+      <Header title="Today's Hearings" timestamp={formatTimestamp(now, updated)} />
       {error ? (
         <ErrorPanel message={error.message} />
       ) : (

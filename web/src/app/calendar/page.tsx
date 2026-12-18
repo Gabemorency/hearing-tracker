@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import CalendarGrid from "@/components/CalendarGrid";
 import ErrorPanel from "@/components/ErrorPanel";
 import SourceNote from "@/components/SourceNote";
+import { withScheduled } from "@/lib/hearings";
 
 // Reading `searchParams` (for ?month=) forces fully dynamic rendering the
 // same way cookies()/headers() do, so `revalidate` wouldn't do anything
@@ -40,9 +41,9 @@ function shiftMonth(year: number, month: number, delta: number) {
 export default async function CalendarPage({
   searchParams,
 }: {
-  searchParams: Promise<{ month?: string }>;
+  searchParams: Promise<{ month?: string; day?: string }>;
 }) {
-  const { month: monthParam } = await searchParams;
+  const { month: monthParam, day: dayParam } = await searchParams;
   const supabase = createPublicClient();
   const now = new Date();
   const todayIso = isoDate(now);
@@ -50,6 +51,11 @@ export default async function CalendarPage({
 
   let year = todayY;
   let month = todayM;
+  const day = dayParam && /^\d{4}-\d{2}-\d{2}$/.test(dayParam) ? dayParam : null;
+  if (day && !monthParam) {
+    year = Number(day.slice(0, 4));
+    month = Number(day.slice(5, 7));
+  }
   if (monthParam && /^\d{4}-\d{2}$/.test(monthParam)) {
     const [y, m] = monthParam.split("-").map(Number);
     if (m >= 1 && m <= 12) {
@@ -62,7 +68,7 @@ export default async function CalendarPage({
   const gridStart = cells[0];
   const gridEnd = cells[cells.length - 1];
 
-  const [{ data, error }, { data: domewatchDays }] = await Promise.all([
+  const [{ data, error }, { data: domewatchDays }, { data: scheduledRows }] = await Promise.all([
     supabase
       .from("hearings")
       .select(
@@ -70,12 +76,17 @@ export default async function CalendarPage({
       )
       .gte("date", gridStart)
       .lte("date", gridEnd)
-      .order("date", { ascending: true })
-      .order("time", { ascending: true }),
+      .order("date", { ascending: true }),
     supabase.from("domewatch_calendar").select("date, labels").gte("date", gridStart).lte("date", gridEnd),
+    supabase
+      .from("baseline_hearings")
+      .select("id, date, chamber, committee, chair, time, building, room, topic, details, witnesses, cancelled, changes")
+      .gt("date", todayIso)
+      .gte("date", gridStart)
+      .lte("date", gridEnd),
   ]);
 
-  const hearings = (data ?? []) as Hearing[];
+  const hearings = withScheduled((data ?? []) as Hearing[], (scheduledRows ?? []) as Hearing[], todayIso);
   const labelsByDate: Record<string, string[]> = {};
   for (const row of domewatchDays ?? []) {
     labelsByDate[row.date] = (row.labels ?? []) as string[];
@@ -99,11 +110,12 @@ export default async function CalendarPage({
             hearings={hearings}
             labelsByDate={labelsByDate}
             todayIso={todayIso}
+            initialDay={day && cells.includes(day) ? day : null}
             prevMonth={shiftMonth(year, month, -1)}
             nextMonth={shiftMonth(year, month, 1)}
             monthLabel={monthLabel}
           />
-          <SourceNote>Hearing schedule: docs.house.gov · senate.gov · Session calendar: domewatch.us</SourceNote>
+          <SourceNote>Hearings: docs.house.gov · Congress.gov (Senate) · committee sites · Session calendar: domewatch.us</SourceNote>
         </>
       )}
     </div>
