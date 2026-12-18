@@ -286,9 +286,6 @@
   "119570": "Committee on the Judiciary",
   "119573": "Committee on Energy and Commerce",
   "119574": "Committee on Ways and Means",
-  "119616": "Committee on Financial Services",
-  "119610": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
-  "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
   "119620": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
   "119614": "Subcommittee on Counterterrorism and Intelligence (Committee on Homeland Security)Subcommittee on Oversight, Investigations, and Accountability (Committee on Homeland Security)",
   "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)",
@@ -358,5 +355,8 @@
   "119569": "Committee on the Budget",
   "119615": "Committee on Financial Services",
   "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
-  "118863": "Committee on Rules"
+  "118863": "Committee on Rules",
+  "119616": "Committee on Financial Services",
+  "119610": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
+  "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)"
 }
