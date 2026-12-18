@@ -286,9 +286,6 @@
   "119570": "Committee on the Judiciary",
   "119573": "Committee on Energy and Commerce",
   "119574": "Committee on Ways and Means",
-  "119615": "Committee on Financial Services",
-  "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
-  "118863": "Committee on Rules",
   "119616": "Committee on Financial Services",
   "119610": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
   "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
@@ -358,5 +355,8 @@
   "119609": "Permanent Select Committee on Intelligence",
   "118861": "Committee on Rules",
   "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)",
-  "119569": "Committee on the Budget"
+  "119569": "Committee on the Budget",
+  "119615": "Committee on Financial Services",
+  "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
+  "118863": "Committee on Rules"
 }
