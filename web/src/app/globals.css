@@ -1074,3 +1074,17 @@ h2 { font: 700 18px/1.2 var(--display); margin: 24px 0 10px; }
 @media (prefers-reduced-motion: reduce) {
   .app-loading__icon { animation: none; opacity: 0.85; }
 }
+
+/* Shown only when a chamber's schedule source has failed for 6+ hours. */
+.source-banner {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(200, 60, 60, 0.35);
+  background: rgba(200, 60, 60, 0.1);
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.source-banner strong { color: var(--danger); }
+.source-banner div + div { margin-top: 6px; }

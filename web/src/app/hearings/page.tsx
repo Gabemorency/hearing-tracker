@@ -1,6 +1,7 @@
 import { createPublicClient } from "@/lib/supabase/public";
 import type { Hearing } from "@/lib/types";
 import Header from "@/components/Header";
+import SourceHealthBanner from "@/components/SourceHealthBanner";
 import StatsBar from "@/components/StatsBar";
 import HearingList from "@/components/HearingList";
 import ErrorPanel from "@/components/ErrorPanel";
@@ -54,6 +55,7 @@ export default async function HearingsPage() {
   return (
     <div className="page">
       <Header title="Today's Hearings" timestamp={formatTimestamp(now, updated)} />
+      <SourceHealthBanner />
       {error ? (
         <ErrorPanel message={error.message} />
       ) : (

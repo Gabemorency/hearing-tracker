@@ -2,6 +2,7 @@ import Link from "next/link";
 import { createPublicClient } from "@/lib/supabase/public";
 import type { Hearing, InstitutionalLeadership, MemberTerm, Vote } from "@/lib/types";
 import Header from "@/components/Header";
+import SourceHealthBanner from "@/components/SourceHealthBanner";
 import ErrorPanel from "@/components/ErrorPanel";
 import HearingCard from "@/components/HearingCard";
 import MemberAvatar from "@/components/MemberAvatar";
@@ -186,6 +187,7 @@ export default async function DashboardPage() {
     <div className="page">
       <Header title="Dashboard" timestamp="Your overview of what's happening in Congress right now." />
       <div className="congress-badge">{ordinal(congress)} Congress</div>
+      <SourceHealthBanner />
 
       {todayError ? (
         <ErrorPanel message={todayError.message} />

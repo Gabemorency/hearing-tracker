@@ -28,6 +28,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 
 try:
@@ -161,12 +162,28 @@ def meeting_to_hearing(meeting):
     }
 
 
-def _get(url, key, params=None):
-    p = {"format": "json", "api_key": key}
+def _get(url, key, params=None, attempts=4):
+    """GET with retries: a dropped connection, a timeout, rate limiting (429)
+    or a server error (5xx) is retried with growing waits (5s, 15s, 45s)
+    before giving up, so one bad moment doesn't cost a whole run."""
+    # The key goes in a header, never the URL: request errors quote the URL,
+    # and those errors end up in logs and in source_status.json.
+    p = {"format": "json"}
     p.update(params or {})
-    r = requests.get(url, params=p, timeout=30, headers={"User-Agent": "hearing-tracker"})
-    r.raise_for_status()
-    return r.json()
+    headers = {"User-Agent": "hearing-tracker", "X-Api-Key": key}
+    for i in range(attempts):
+        try:
+            r = requests.get(url, params=p, timeout=30, headers=headers)
+            if r.status_code == 429 or r.status_code >= 500:
+                raise requests.HTTPError(f"{r.status_code} from congress.gov", response=r)
+            r.raise_for_status()
+            return r.json()
+        except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as e:
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            retryable = status is None or status == 429 or status >= 500
+            if not retryable or i == attempts - 1:
+                raise
+            time.sleep(5 * 3 ** i)
 
 
 def fetch_meetings(start, end, key=None, lookback_days=120, cache_path=CACHE_FILE):

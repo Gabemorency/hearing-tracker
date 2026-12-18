@@ -672,8 +672,10 @@ async def scrape():
                 })
             await page.close()
             print(f"✅ House: {sum(1 for h in scraped if h['chamber']=='House')} hearings")
+            SOURCE_OK["house"] = ""
         except Exception as e:
-            print(f"❌ House: {e}")
+            print(f"::error::House schedule unavailable (docs.house.gov): {e}")
+            SOURCE_OK["house"] = f"docs.house.gov: {e}"
 
         # ── Senate — senate.gov with multi-strategy show-all ─────────────────
         senate_from_main = []
@@ -775,6 +777,8 @@ async def scrape():
 
             await page.close()
             print(f"✅ Senate main: {len(senate_from_main)} hearings")
+            if senate_from_main:
+                SOURCE_OK["senate"] = ""
         except Exception as e:
             print(f"❌ Senate main: {e}")
 
@@ -795,8 +799,10 @@ async def scrape():
                     senate_from_main.append(h)
                     print(f"  Senate (congress.gov): {h['committee']} | {h['time']} | {h['room']}")
                 print(f"✅ Senate via congress.gov: {len(senate_from_main)} hearings")
+                SOURCE_OK["senate"] = ""
             except Exception as e:
                 print(f"::error::Senate schedule unavailable: senate.gov is blocked and congress.gov failed: {e}")
+                SOURCE_OK["senate"] = f"congress.gov: {e}"
 
         scraped.extend(senate_from_main)
 
@@ -1783,9 +1789,18 @@ if ("serviceWorker" in navigator) {{
 </body>
 </html>"""
 
+# Whether each chamber's schedule was actually checked this run: "" means
+# yes, any other string is what went wrong. A source that failed is recorded
+# as failed even when the day's list happens to be empty, so an outage can
+# never again pass for "no hearings" (see source_status.py).
+SOURCE_OK = {"house": "not checked", "senate": "not checked"}
+
+
 async def main():
     print(f"🗓  Scraping for {today_long} ({tz_label})...")
     hearings = await scrape()
+    from source_status import record
+    record(SOURCE_OK, now_utc)
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(build_html(hearings))
     print("✅ index.html written.")

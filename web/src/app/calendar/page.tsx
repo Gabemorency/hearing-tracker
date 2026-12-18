@@ -1,6 +1,7 @@
 import { createPublicClient } from "@/lib/supabase/public";
 import type { Hearing } from "@/lib/types";
 import Header from "@/components/Header";
+import SourceHealthBanner from "@/components/SourceHealthBanner";
 import CalendarGrid from "@/components/CalendarGrid";
 import ErrorPanel from "@/components/ErrorPanel";
 import SourceNote from "@/components/SourceNote";
@@ -99,6 +100,7 @@ export default async function CalendarPage({
   return (
     <div className="page">
       <Header title="Hearing Calendar" timestamp="Tap any day to see what's scheduled." />
+      <SourceHealthBanner />
       {error ? (
         <ErrorPanel message={error.message} />
       ) : (

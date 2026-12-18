@@ -66,7 +66,13 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html snapshot.json domewatch_whip.json domewatch_meetings.json domewatch_floor.json domewatch_meeting_committees.json calendar_history.json senate_meetings_cache.json
+          git add index.html snapshot.json domewatch_whip.json domewatch_meetings.json domewatch_floor.json domewatch_meeting_committees.json calendar_history.json senate_meetings_cache.json source_status.json
           git diff --cached --quiet || git commit -m "Auto-update $(date -u '+%Y-%m-%d %H:%M UTC')"
           git pull --rebase
           git push
+
+      # Runs after the commit so the data that did come through is still
+      # saved. Fails the run (and GitHub emails you) when a chamber's
+      # schedule hasn't been checked successfully for 6+ hours.
+      - name: Check every schedule source is working
+        run: python source_status.py
