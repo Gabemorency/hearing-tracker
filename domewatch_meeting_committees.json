@@ -287,15 +287,12 @@
   "119573": "Committee on Energy and Commerce",
   "119574": "Committee on Ways and Means",
   "119540": "Subcommittee on Financial Services and General Government (Committee on Appropriations)",
-  "119642": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
   "119571": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119542": "Subcommittee on Immigration Integrity, Security, and Enforcement (Committee on the Judiciary)",
   "119543": "Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)",
-  "118856": "Committee on Rules",
   "119546": "Committee on Financial Services",
   "119548": "Subcommittee on Transportation, and Housing and Urban Development, and Related Agencies (Committee on Appropriations)",
   "119550": "Subcommittee on Energy (Committee on Energy and Commerce)",
-  "119611": "Committee on Ethics",
   "119554": "Europe Subcommittee (Committee on Foreign Affairs)",
   "119556": "Committee on Science, Space, and Technology",
   "119644": "Committee on Science, Space, and Technology",
@@ -358,5 +355,8 @@
   "119612": "Committee on Science, Space, and Technology",
   "119583": "Committee on Education and Workforce",
   "119607": "Committee on Natural Resources",
-  "119643": "Committee on Agriculture"
+  "119643": "Committee on Agriculture",
+  "119642": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
+  "118856": "Committee on Rules",
+  "119611": "Committee on Ethics"
 }
