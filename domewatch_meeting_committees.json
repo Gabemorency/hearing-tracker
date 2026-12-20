@@ -301,9 +301,6 @@
   "119541": "Subcommittee on Innovation, Entrepreneurship, and Workforce Development (Committee on Small Business)",
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
-  "119589": "Committee on Homeland Security",
-  "119597": "Subcommittee on Contracting and Infrastructure (Committee on Small Business)",
-  "119594": "Subcommittee on Federal Law Enforcement (Committee on Oversight and Government Reform)",
   "119596": "Subcommittee on Health (Committee on Veterans' Affairs)",
   "119590": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
   "119592": "Africa Subcommittee (Committee on Foreign Affairs)",
@@ -358,5 +355,8 @@
   "119611": "Committee on Ethics",
   "119644": "Committee on Science, Space, and Technology",
   "119588": "Committee on Education and Workforce",
-  "118862": "Committee on Rules"
+  "118862": "Committee on Rules",
+  "119589": "Committee on Homeland Security",
+  "119597": "Subcommittee on Contracting and Infrastructure (Committee on Small Business)",
+  "119594": "Subcommittee on Federal Law Enforcement (Committee on Oversight and Government Reform)"
 }
