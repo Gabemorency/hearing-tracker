@@ -301,9 +301,6 @@
   "119541": "Subcommittee on Innovation, Entrepreneurship, and Workforce Development (Committee on Small Business)",
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
-  "119632": "Permanent Select Committee on Intelligence",
-  "119629": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
-  "119591": "Subcommittee on Federal Lands (Committee on Natural Resources)",
   "119626": "Europe Subcommittee (Committee on Foreign Affairs)",
   "119627": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119593": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa",
@@ -358,5 +355,8 @@
   "119592": "Africa Subcommittee (Committee on Foreign Affairs)",
   "119625": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
   "119628": "Committee on Small Business",
-  "119630": "Committee on Agriculture"
+  "119630": "Committee on Agriculture",
+  "119632": "Permanent Select Committee on Intelligence",
+  "119629": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
+  "119591": "Subcommittee on Federal Lands (Committee on Natural Resources)"
 }
