@@ -301,9 +301,6 @@
   "119541": "Subcommittee on Innovation, Entrepreneurship, and Workforce Development (Committee on Small Business)",
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
-  "119634": "Committee on Education and Workforce",
-  "119635": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
-  "119637": "Committee on Ways and Means",
   "119631": "Committee on Veterans' Affairs",
   "119636": "Subcommittee on Transportation and Maritime Security (Committee on Homeland Security)",
   "119604": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)",
@@ -358,5 +355,8 @@
   "119601": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
   "119608": "Committee on Foreign Affairs",
   "119599": "Committee on Veterans' Affairs",
-  "119613": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)"
+  "119613": "Subcommittee on Cybersecurity and Infrastructure Protection (Committee on Homeland Security)",
+  "119634": "Committee on Education and Workforce",
+  "119635": "Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet (Committee on the Judiciary)",
+  "119637": "Committee on Ways and Means"
 }
