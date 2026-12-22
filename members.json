@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2:27 AM ET",
+  "generated": "5:48 PM ET",
   "senators": [
     {
       "bioguide_id": "G000386",
@@ -16372,81 +16372,6 @@
       "bio_slug": "gus-m-bilirakis"
     },
     {
-      "bioguide_id": "B000825",
-      "name": "Lauren Boebert",
-      "first": "Lauren",
-      "last": "Boebert",
-      "nickname": "",
-      "chamber": "house",
-      "state": "CO",
-      "party": "Republican",
-      "party_short": "R",
-      "party_class": "rep",
-      "district": 4,
-      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/B000825.jpg",
-      "initials": "LB",
-      "leadership": {
-        "label": "Subcmte. Chair",
-        "tier": 6,
-        "committee": "House Committee on Natural Resources — Oversight and Investigations"
-      },
-      "committees": [
-        {
-          "committee": "House Committee on Natural Resources",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 10,
-          "is_full_committee": true
-        },
-        {
-          "committee": "House Committee on Oversight and Government Reform",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 18,
-          "is_full_committee": true
-        },
-        {
-          "committee": "House Committee on Natural Resources — Oversight and Investigations",
-          "chamber": "House",
-          "role": "Vice Chair",
-          "rank": 2,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Natural Resources — Water, Wildlife and Fisheries",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Oversight and Government Reform — Economic Growth, Energy Policy, and Regulatory Affairs",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Oversight and Government Reform — Federal Law Enforcement",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Oversight and Government Reform — Delivering on Government Efficiency",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 6,
-          "is_full_committee": false
-        }
-      ],
-      "caucuses": [],
-      "delegate": false,
-      "bio": "Lauren Boebert was born on December 15, 1986, in Altamonte Springs, Florida, and was raised primarily in Colorado, where she later settled in Garfield County. She did not pursue a traditional four-year college degree, instead earning her GED in 2020, and built her professional background as a small business owner, co-founding Shooters Grill in Rifle, Colorado, a restaurant known for its policy of allowing staff to openly carry firearms.\n\nBoebert was first elected to the U.S. House of Representatives in November 2020, defeating five-term Republican incumbent Scott Tipton in the primary before winning the general election to represent Colorado's 3rd Congressional District. She has served on committees including the House Natural Resources Committee and the House Budget Committee, and she is widely known as a staunch Second Amendment advocate, a vocal supporter of President Donald Trump, and a prominent figure within the House Freedom Caucus. In 2024, she successfully ran for Colorado's newly redrawn 4th Congressional District rather than seek reelection in the highly competitive 3rd District.\n\nBoebert currently represents Colorado's 4th Congressional District, a sprawling eastern Colorado district that includes rural plains communities and agricultural regions. She continues to focus on issues including gun rights, energy production, border security, and reducing federal government spending. Her legislative priorities have reflected the conservative values of her constituents, with particular emphasis on supporting fossil fuel industries, opposing federal land restrictions, and advocating for limited government intervention.",
-      "bio_slug": "lauren-boebert"
-    },
-    {
       "bioguide_id": "B001317",
       "name": "Josh Brecheen",
       "first": "Josh",
@@ -26504,74 +26429,6 @@
       "delegate": false,
       "bio": "John Raymond Garamendi was born on January 24, 1945, in Molokai, Hawaii, and grew up in Nevada and California. He earned his undergraduate degree from the University of California, Berkeley in 1966 and his MBA from Harvard Business School in 1970, and worked in international development with the Peace Corps and served in the California State Legislature, as California Insurance Commissioner, and as Lieutenant Governor.\n\nGaramendi was elected to the U.S. House in 2009 in a special election, representing a Northern California district in the Sacramento area, and has been reelected since. He has served on the Armed Services Committee and the Transportation and Infrastructure Committee, focusing on military affairs, water policy, and California agricultural issues.\n\nGaramendi serves on the Armed Services and Transportation Committees and focuses on defense policy, particularly the Army Corps of Engineers and military construction, water infrastructure in California, and transportation investment. He has been particularly active on military readiness issues and on protecting agricultural water rights in the Sacramento Valley.",
       "bio_slug": "john-garamendi"
-    },
-    {
-      "bioguide_id": "G000585",
-      "name": "Jimmy Gomez",
-      "first": "Jimmy",
-      "last": "Gomez",
-      "nickname": "",
-      "chamber": "house",
-      "state": "CA",
-      "party": "Democrat",
-      "party_short": "D",
-      "party_class": "dem",
-      "district": 34,
-      "photo_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/G000585.jpg",
-      "initials": "JG",
-      "leadership": {
-        "label": "Subcmte. Ranking Member",
-        "tier": 7,
-        "committee": "House Permanent Select Committee on Intelligence — Central Intelligence Agency"
-      },
-      "committees": [
-        {
-          "committee": "House Committee on Ways and Means",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 16,
-          "is_full_committee": true
-        },
-        {
-          "committee": "House Permanent Select Committee on Intelligence",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 9,
-          "is_full_committee": true
-        },
-        {
-          "committee": "House Committee on Ways and Means — Tax",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 5,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Committee on Ways and Means — Work and Welfare",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 5,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Permanent Select Committee on Intelligence — Central Intelligence Agency",
-          "chamber": "House",
-          "role": "Ranking Member",
-          "rank": 1,
-          "is_full_committee": false
-        },
-        {
-          "committee": "House Permanent Select Committee on Intelligence — National Intelligence Enterprise",
-          "chamber": "House",
-          "role": "Member",
-          "rank": 4,
-          "is_full_committee": false
-        }
-      ],
-      "caucuses": [],
-      "delegate": false,
-      "bio": "Jimmy Gomez was born in Ramona, California, and raised in a working-class family with roots in Mexico, an upbringing that deeply shaped his commitment to economic equity and immigrant communities. He earned a bachelor's degree from UCLA and a master's degree in public policy from Harvard University's Kennedy School of Government. Before entering Congress, Gomez worked as a labor organizer and served in the California State Assembly, representing the 51st district from 2012 to 2017.\n\nGomez was first elected to the United States House of Representatives in 2017, winning a special election to fill the seat vacated by Xavier Becerra. He has served on the House Ways and Means Committee, where he has worked on tax policy, healthcare, and social safety net legislation. Gomez is particularly well known for his advocacy on behalf of working families, immigrants, and underserved urban communities in the Los Angeles area.\n\nGomez currently represents California's 34th Congressional District, which encompasses communities in central and east Los Angeles. He has focused heavily on expanding access to affordable healthcare, strengthening the Affordable Care Act, and addressing economic inequality. In recent years, Gomez has also been a vocal advocate for child tax credit expansion and has worked to secure federal investments in housing and infrastructure for his constituents.",
-      "bio_slug": "jimmy-gomez"
     },
     {
       "bioguide_id": "G000583",
