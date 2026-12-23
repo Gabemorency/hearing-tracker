@@ -6643,5 +6643,24 @@
       }
     ],
     "inSession": false
+  },
+  "2026-12-23": {
+    "hearings": [
+      {
+        "chamber": "House",
+        "committee": "Committee on Science, Space, and Technology",
+        "chair": "",
+        "time": "10:00 AM ET",
+        "building": "Rayburn (RHOB)",
+        "room": "2318 RHOB",
+        "topic": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+        "witnesses": [],
+        "details": "",
+        "cancelled": false,
+        "changes": [],
+        "link": "https://science.house.gov/hearings"
+      }
+    ],
+    "inSession": false
   }
 }
