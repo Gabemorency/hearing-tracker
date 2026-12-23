@@ -301,9 +301,6 @@
   "119541": "Subcommittee on Innovation, Entrepreneurship, and Workforce Development (Committee on Small Business)",
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
-  "119609": "Permanent Select Committee on Intelligence",
-  "118861": "Committee on Rules",
-  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)",
   "119569": "Committee on the Budget",
   "119615": "Committee on Financial Services",
   "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
@@ -358,5 +355,8 @@
   "119604": "Subcommittee on Indian and Insular Affairs (Committee on Natural Resources)",
   "119605": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119606": "East Asia and Pacific Subcommittee (Committee on Foreign Affairs)",
-  "119575": "Committee on Ways and Means"
+  "119575": "Committee on Ways and Means",
+  "119609": "Permanent Select Committee on Intelligence",
+  "118861": "Committee on Rules",
+  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)"
 }
