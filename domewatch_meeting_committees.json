@@ -302,9 +302,6 @@
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
   "119569": "Committee on the Budget",
-  "119618": "Europe Subcommittee (Committee on Foreign Affairs)",
-  "119622": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
-  "119612": "Committee on Science, Space, and Technology",
   "119583": "Committee on Education and Workforce",
   "119607": "Committee on Natural Resources",
   "119643": "Committee on Agriculture",
@@ -358,5 +355,8 @@
   "119621": "Subcommittee on the Constitution and Limited Government (Committee on the Judiciary)Subcommittee on Crime and Federal Government Surveillance (Committee on the Judiciary)",
   "119641": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
   "119639": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
-  "119640": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa"
+  "119640": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Pa",
+  "119618": "Europe Subcommittee (Committee on Foreign Affairs)",
+  "119622": "Subcommittee on Health, Employment, Labor, and Pensions (Committee on Education and Workforce)",
+  "119612": "Committee on Science, Space, and Technology"
 }
