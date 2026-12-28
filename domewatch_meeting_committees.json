@@ -302,9 +302,6 @@
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
   "119569": "Committee on the Budget",
-  "119615": "Committee on Financial Services",
-  "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
-  "118863": "Committee on Rules",
   "119616": "Committee on Financial Services",
   "119610": "Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)",
   "119619": "Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs (Committee on Oversight and Government Reform)Subcommittee on Cybersecurity, Information Technology, and Government Innovation (Committee on Oversight and Government Reform)",
@@ -358,5 +355,8 @@
   "119575": "Committee on Ways and Means",
   "119609": "Permanent Select Committee on Intelligence",
   "118861": "Committee on Rules",
-  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)"
+  "119578": "Subcommittee on Emergency Management and Technology (Committee on Homeland Security)",
+  "119615": "Committee on Financial Services",
+  "119617": "Subcommittee on Economic Growth, Tax, and Capital Access (Committee on Small Business)",
+  "118863": "Committee on Rules"
 }
