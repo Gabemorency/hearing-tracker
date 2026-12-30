@@ -302,9 +302,6 @@
   "119545": "South and Central Asia Subcommittee (Committee on Foreign Affairs)",
   "119553": "Subcommittee on Delivering on Government Efficiency (Committee on Oversight and Government Reform)",
   "119569": "Committee on the Budget",
-  "119642": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
-  "118856": "Committee on Rules",
-  "119611": "Committee on Ethics",
   "119644": "Committee on Science, Space, and Technology",
   "119588": "Committee on Education and Workforce",
   "118862": "Committee on Rules",
@@ -358,5 +355,8 @@
   "119612": "Committee on Science, Space, and Technology",
   "119583": "Committee on Education and Workforce",
   "119607": "Committee on Natural Resources",
-  "119643": "Committee on Agriculture"
+  "119643": "Committee on Agriculture",
+  "119642": "Subcommittee on Higher Education and Workforce Development (Committee on Education and Workforce)",
+  "118856": "Committee on Rules",
+  "119611": "Committee on Ethics"
 }
